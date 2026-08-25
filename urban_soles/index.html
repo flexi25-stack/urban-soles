@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Urban Soles - quality sneakers, slides and casual footwear in Kenya.">
+  <title>Urban Soles | Step Into Your Style</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <a class="logo" href="#home">URBAN<span>SOLES</span></a>
+    <nav class="nav" id="nav">
+      <a href="#home">Home</a>
+      <a href="#shop">Shop</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">FRESH DROPS • QUALITY • STYLE</p>
+        <h1>Step Into Your <span>Style.</span></h1>
+        <p>Premium-looking footwear for everyday life. Shop online or contact Urban Soles for physical purchases and delivery arrangements.</p>
+        <div class="hero-actions">
+          <a href="#shop" class="btn primary">Shop Collection</a>
+          <a class="btn whatsapp" href="https://wa.me/254791299696?text=Hi%20Urban%20Soles%2C%20I%27d%20like%20to%20make%20an%20inquiry." target="_blank">WhatsApp Us</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="hero-badge">NEW</div>
+        <img src="images/jordan4-black.jpg" alt="Black Jordan-style high-top sneaker">
+        <div class="hero-caption">
+          <span>Featured Drop</span>
+          <strong>Black High-Top Sneaker</strong>
+          <b>KSh 4,500</b>
+        </div>
+      </div>
+    </section>
+
+    <section class="shop-section" id="shop">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">OUR COLLECTION</p>
+          <h2>Find Your Next Pair</h2>
+        </div>
+        <div class="filters">
+          <button class="filter active" data-category="all">All</button>
+          <button class="filter" data-category="sneakers">Sneakers</button>
+          <button class="filter" data-category="slides">Slides</button>
+        </div>
+      </div>
+
+      <div class="products" id="products"></div>
+    </section>
+
+    <section class="features" id="about">
+      <div class="feature"><span>✓</span><div><h3>Quality Picks</h3><p>Carefully selected styles for everyday wear.</p></div></div>
+      <div class="feature"><span>⚡</span><div><h3>Quick Response</h3><p>Chat with us directly on WhatsApp or call.</p></div></div>
+      <div class="feature"><span>📍</span><div><h3>Physical Shopping</h3><p>Contact us to arrange an in-person purchase.</p></div></div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div>
+        <p class="eyebrow">GET IN TOUCH</p>
+        <h2>Ready for a new pair?</h2>
+        <p>Ask about available sizes, colours, delivery and physical shopping.</p>
+      </div>
+      <div class="contact-actions">
+        <a class="contact-btn" href="tel:+254791299696">📞 Call +254 791 299 696</a>
+        <a class="contact-btn green" href="https://wa.me/254791299696" target="_blank">💬 WhatsApp +254 791 299 696</a>
+      </div>
+    </section>
+  </main>
+
+  <div class="cart" id="cart">
+    <div class="cart-header">
+      <h3>Your Order</h3>
+      <button id="closeCart">×</button>
+    </div>
+    <div id="cartItems"></div>
+    <div class="cart-total"><span>Total</span><strong id="cartTotal">KSh 0</strong></div>
+    <button class="btn whatsapp checkout" id="checkout">Order on WhatsApp</button>
+  </div>
+  <div class="overlay" id="overlay"></div>
+
+  <button class="floating-cart" id="openCart" aria-label="Open shopping cart">🛒 <span id="cartCount">0</span></button>
+
+  <footer>
+    <div class="footer-logo">URBAN<span>SOLES</span></div>
+    <p>© 2026 Urban Soles. All rights reserved.</p>
+    <p>Call / WhatsApp: <a href="tel:+254791299696">+254 791 299 696</a></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

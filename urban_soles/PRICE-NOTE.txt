@@ -1,0 +1,9 @@
+Urban Soles sample prices used in this version:
+Black High-Top Sneaker — KSh 4,500
+White & Burgundy High-Top — KSh 4,500
+Black Double-Buckle Slides — KSh 1,500
+White & Black Puma-Style Sneaker — KSh 3,500
+Brown Double-Buckle Slides — KSh 1,500
+
+Edit prices in script.js if your actual selling prices differ.
+Customer calls/WhatsApp: +254 791 299 696
